@@ -1,0 +1,24 @@
+{
+  "title": "sdn-ddos-rerouting: Simulator and experiments for rerouting under DDoS congestion in SDN",
+  "upload_type": "software",
+  "description": "Flow-level simulator, five routing methods and experiments on a two-corridor network, Abilene and NSFNET, accompanying the paper 'When Does Lightweight Rerouting Help under DDoS Congestion?'",
+  "creators": [
+    {
+      "name": "Jimoh, Babatunde",
+      "affiliation": "Baze University, Abuja, Nigeria",
+      "orcid": "0009-0005-9772-0796"
+    },
+    {
+      "name": "George, Gilbert",
+      "affiliation": "Nile University of Nigeria, Abuja, Nigeria",
+      "orcid": "0000-0003-4114-9226"
+    },
+    {
+      "name": "Saidu, Isah Charles",
+      "affiliation": "African University of Science and Technology, Abuja, Nigeria"
+    }
+  ],
+  "keywords": ["software-defined networking", "DDoS", "rerouting", "widest-path routing", "simulation"],
+  "license": "mit",
+  "access_right": "open"
+}
